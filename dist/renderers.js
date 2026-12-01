@@ -79,16 +79,19 @@ export function renderSettings(root, prefs, bankSize, onChange, back) {
             ["mateusz", "Mateusz"],
         ]
         : [
-            ["komputery", "Komputery"],
             ["wiedza ogólna", "Ogólna"],
+            ["komputery", "Komputery"],
         ];
     root.replaceChildren(el("section", { cls: "start settings" }, el("h2", { text: "Ustawienia" }), choice("Tryb", [
         [false, "Milionerzy"],
         [true, "Osobowość"],
-    ], personality, (p) => onChange({ ...prefs, category: p ? "chleb" : "komputery" })), choice("Kategoria", categories, prefs.category ?? "komputery", (category) => onChange({ ...prefs, category })), choice("Dźwięk", [
+    ], personality, (p) => onChange({ ...prefs, category: p ? "chleb" : "komputery" })), choice("Kategoria", categories, prefs.category ?? "chleb", (category) => onChange({ ...prefs, category })), choice("Dźwięk", [
         [true, "wł."],
         [false, "wył."],
-    ], prefs.sound, (sound) => onChange({ ...prefs, sound })), shownIf(!personality, choice("Limit czasu", [
+    ], prefs.sound, (sound) => onChange({ ...prefs, sound })), choice("Muzyka", [
+        [true, "tak"],
+        [false, "nie"],
+    ], prefs.music ?? true, (music) => onChange({ ...prefs, music })), shownIf(!personality, choice("Limit czasu", [
         [15, "15 s"],
         [30, "30 s"],
         [60, "60 s"],

@@ -112,6 +112,7 @@ export function validatePersonality(data) {
 export function isPrefs(x) {
     return (isRecord(x) &&
         typeof x.sound === "boolean" &&
+        (x.music === undefined || typeof x.music === "boolean") &&
         (x.limitSec === null || typeof x.limitSec === "number") &&
         typeof x.questionCount === "number" &&
         (x.coward === undefined || typeof x.coward === "boolean") &&

@@ -114,8 +114,8 @@ export function renderSettings(
         ["mateusz", "Mateusz"],
       ]
     : [
-        ["komputery", "Komputery"],
         ["wiedza ogólna", "Ogólna"],
+        ["komputery", "Komputery"],
       ];
 
   root.replaceChildren(
@@ -132,7 +132,7 @@ export function renderSettings(
         personality,
         (p) => onChange({ ...prefs, category: p ? "chleb" : "komputery" }),
       ),
-      choice("Kategoria", categories, prefs.category ?? "komputery", (category) => onChange({ ...prefs, category })),
+      choice("Kategoria", categories, prefs.category ?? "chleb", (category) => onChange({ ...prefs, category })),
       choice(
         "Dźwięk",
         [
@@ -141,6 +141,15 @@ export function renderSettings(
         ],
         prefs.sound,
         (sound) => onChange({ ...prefs, sound }),
+      ),
+      choice(
+        "Muzyka",
+        [
+          [true, "tak"],
+          [false, "nie"],
+        ],
+        prefs.music ?? true,
+        (music) => onChange({ ...prefs, music }),
       ),
       shownIf(
         !personality,

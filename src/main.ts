@@ -46,6 +46,9 @@ function byId(id: string): HTMLElement {
 
 class Sounds {
   muted = false;
+  music = true;
+  private readonly theme = Object.assign(new Audio("assets/qscv.mp3"), { loop: true });
+  private wantTheme = false;
 
   play(src: string): void {
     if (this.muted) return;
@@ -54,6 +57,24 @@ class Sounds {
 
   muteAll(): void {
     this.muted = true;
+    this.music = false;
+    this.menuTheme(false);
+  }
+
+  menuTheme(on: boolean): void {
+    this.wantTheme = on && this.music;
+    if (!this.wantTheme) {
+      this.theme.pause();
+      return;
+    }
+    if (!this.theme.paused) return;
+    this.theme.play().catch(() => {
+      const retry = (): void => {
+        if (this.wantTheme) void this.theme.play().catch(() => undefined);
+      };
+      document.addEventListener("pointerdown", retry, { once: true });
+      document.addEventListener("keydown", retry, { once: true });
+    });
   }
 
   loopFrom(src: string, fromSec: number): void {
@@ -87,6 +108,7 @@ class App {
     };
     this.quiz = this.applyPrefs();
     this.applyCategory();
+    new MutationObserver(() => this.syncTheme()).observe(document.body, { attributes: true, attributeFilter: ["data-view"] });
 
     if (this.os === "windows") {
       const chance = this.debug.bsod ? 1 : 1 / 64;
@@ -127,8 +149,13 @@ class App {
     });
   }
 
+  private syncTheme(): void {
+    const view = document.body.dataset.view;
+    this.sounds.menuTheme(view === "start" || view === "settings");
+  }
+
   private get category(): Category {
-    return this.prefs.category ?? "komputery";
+    return this.prefs.category ?? "chleb";
   }
 
   private get eggs(): boolean {
@@ -188,6 +215,7 @@ class App {
     const prizeOverrides: Record<number, number> = this.category === "wiedza ogólna" ? { 55_000: 69_000 } : { 380_000: 420_000 };
     const ustawienia = { ...rest, progZaliczenia: threshold, liczbaPytan: this.prefs.questionCount, prizeOverrides };
     this.sounds.muted = !this.prefs.sound;
+    this.sounds.music = this.prefs.music ?? true;
     return {
       ...this.baseQuiz,
       ustawienia: this.prefs.limitSec === null ? ustawienia : { ...ustawienia, limitCzasuSek: this.prefs.limitSec },
@@ -205,6 +233,7 @@ class App {
         this.storage.savePrefs(p);
         this.quiz = this.applyPrefs();
         this.applyCategory();
+        this.syncTheme();
         this.showSettings();
       },
       () => this.showStart(),

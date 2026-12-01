@@ -21,6 +21,9 @@ function byId(id) {
 class Sounds {
     constructor() {
         this.muted = false;
+        this.music = true;
+        this.theme = Object.assign(new Audio("assets/qscv.mp3"), { loop: true });
+        this.wantTheme = false;
     }
     play(src) {
         if (this.muted)
@@ -29,6 +32,25 @@ class Sounds {
     }
     muteAll() {
         this.muted = true;
+        this.music = false;
+        this.menuTheme(false);
+    }
+    menuTheme(on) {
+        this.wantTheme = on && this.music;
+        if (!this.wantTheme) {
+            this.theme.pause();
+            return;
+        }
+        if (!this.theme.paused)
+            return;
+        this.theme.play().catch(() => {
+            const retry = () => {
+                if (this.wantTheme)
+                    void this.theme.play().catch(() => undefined);
+            };
+            document.addEventListener("pointerdown", retry, { once: true });
+            document.addEventListener("keydown", retry, { once: true });
+        });
     }
     loopFrom(src, fromSec) {
         const track = new Audio(src);
@@ -57,6 +79,7 @@ class App {
         };
         this.quiz = this.applyPrefs();
         this.applyCategory();
+        new MutationObserver(() => this.syncTheme()).observe(document.body, { attributes: true, attributeFilter: ["data-view"] });
         if (this.os === "windows") {
             const chance = this.debug.bsod ? 1 : 1 / 64;
             this.view.addEventListener("click", (e) => {
@@ -94,8 +117,12 @@ class App {
                 this.clock.start();
         });
     }
+    syncTheme() {
+        const view = document.body.dataset.view;
+        this.sounds.menuTheme(view === "start" || view === "settings");
+    }
     get category() {
-        return this.prefs.category ?? "komputery";
+        return this.prefs.category ?? "chleb";
     }
     get eggs() {
         return this.category === "komputery";
@@ -151,6 +178,7 @@ class App {
         const prizeOverrides = this.category === "wiedza ogólna" ? { 55000: 69000 } : { 380000: 420000 };
         const ustawienia = { ...rest, progZaliczenia: threshold, liczbaPytan: this.prefs.questionCount, prizeOverrides };
         this.sounds.muted = !this.prefs.sound;
+        this.sounds.music = this.prefs.music ?? true;
         return {
             ...this.baseQuiz,
             ustawienia: this.prefs.limitSec === null ? ustawienia : { ...ustawienia, limitCzasuSek: this.prefs.limitSec },
@@ -163,6 +191,7 @@ class App {
             this.storage.savePrefs(p);
             this.quiz = this.applyPrefs();
             this.applyCategory();
+            this.syncTheme();
             this.showSettings();
         }, () => this.showStart());
     }

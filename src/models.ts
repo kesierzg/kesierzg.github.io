@@ -161,6 +161,7 @@ export function isSessionState(x: unknown): x is SessionState {
 
 export interface Prefs {
   sound: boolean;
+  music?: boolean;
   limitSec: number | null;
   questionCount: number;
   coward?: boolean;
@@ -219,6 +220,7 @@ export function isPrefs(x: unknown): x is Prefs {
   return (
     isRecord(x) &&
     typeof x.sound === "boolean" &&
+    (x.music === undefined || typeof x.music === "boolean") &&
     (x.limitSec === null || typeof x.limitSec === "number") &&
     typeof x.questionCount === "number" &&
     (x.coward === undefined || typeof x.coward === "boolean") &&
