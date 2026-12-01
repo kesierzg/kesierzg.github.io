@@ -1,0 +1,241 @@
+{
+  "tytul": "Jakim chlebem jesteś?",
+  "wyniki": {
+    "razowy": {
+      "nazwa": "Chleb razowy",
+      "kim": "chlebem razowym",
+      "opis": "Konkretny i porządny. Wstajesz wcześnie i lubisz, jak wszystko jest na swoim miejscu.",
+      "obraz": "assets/chleb/razowy.jpg"
+    },
+    "bagietka": {
+      "nazwa": "Bagietka",
+      "kim": "bagietką",
+      "opis": "Elegancki z zewnątrz, twardy w środku. Masz zdanie na każdy temat.",
+      "obraz": "assets/chleb/bagieta.jpg"
+    },
+    "tostowy": {
+      "nazwa": "Chleb tostowy",
+      "kim": "chlebem tostowym",
+      "opis": "Miękki i bezproblemowy. Pasujesz do wszystkiego i nikt się z tobą nie kłóci.",
+      "obraz": "assets/chleb/tostowy.jpg"
+    },
+    "chalka": {
+      "nazwa": "Chałka",
+      "kim": "chałką",
+      "opis": "Słodki i trochę za bardzo wystrojony. Na imprezie zawsze cię słychać.",
+      "obraz": "assets/chleb/chauken.jpg"
+    }
+  },
+  "pytania": [
+    {
+      "tresc": "Jak zaczynasz dzień?",
+      "odpowiedzi": [
+        {
+          "tekst": "Owsianka i lista zadań",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Espresso na stojąco",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "Co jest w lodówce, to jest",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Kakao i coś słodkiego",
+          "wynik": "chalka"
+        }
+      ]
+    },
+    {
+      "tresc": "Jak jesz pizzę?",
+      "odpowiedzi": [
+        {
+          "tekst": "Nożem i widelcem",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Tylko na cienkim cieście",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "Odgrzewaną z wczoraj",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Z ananasem",
+          "wynik": "chalka"
+        }
+      ]
+    },
+    {
+      "tresc": "Co robisz w piątek wieczorem?",
+      "odpowiedzi": [
+        {
+          "tekst": "Śpię o 22",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Gram w Tibię",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "Netflix i kanapa",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Impreza do rana",
+          "wynik": "chalka"
+        }
+      ]
+    },
+    {
+      "tresc": "Co czytasz?",
+      "odpowiedzi": [
+        {
+          "tekst": "Poradniki",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Poezję",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "Nic",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Komiksy",
+          "wynik": "chalka"
+        }
+      ]
+    },
+    {
+      "tresc": "Jak odpisujesz na wiadomości?",
+      "odpowiedzi": [
+        {
+          "tekst": "Po namyśle, pełnym zdaniem",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Długo i z ironią",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "„ok”",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Samymi emoji",
+          "wynik": "chalka"
+        }
+      ]
+    },
+    {
+      "tresc": "Wymarzony urlop?",
+      "odpowiedzi": [
+        {
+          "tekst": "Góry i namiot",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Paryż",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "All inclusive",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Festiwal muzyczny",
+          "wynik": "chalka"
+        }
+      ]
+    },
+    {
+      "tresc": "Jak wygląda twój pokój?",
+      "odpowiedzi": [
+        {
+          "tekst": "Porządek",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Rośliny i obrazy",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "Okruszki i kubek",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Lampki i figurki",
+          "wynik": "chalka"
+        }
+      ]
+    },
+    {
+      "tresc": "Co bierzesz na imprezę?",
+      "odpowiedzi": [
+        {
+          "tekst": "Wodę mineralną",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Ser i wino",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "Chipsy z Biedronki",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Ciasto domowej roboty",
+          "wynik": "chalka"
+        }
+      ]
+    },
+    {
+      "tresc": "Ulubiona muzyka?",
+      "odpowiedzi": [
+        {
+          "tekst": "Klasyczna",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Jazz",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "Co leci w radiu",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Synthwave",
+          "wynik": "chalka"
+        }
+      ]
+    },
+    {
+      "tresc": "Co robisz w korku?",
+      "odpowiedzi": [
+        {
+          "tekst": "Słucham audiobooka",
+          "wynik": "razowy"
+        },
+        {
+          "tekst": "Wzdycham z wyższością",
+          "wynik": "bagietka"
+        },
+        {
+          "tekst": "Czekam",
+          "wynik": "tostowy"
+        },
+        {
+          "tekst": "Śpiewam na cały głos",
+          "wynik": "chalka"
+        }
+      ]
+    }
+  ]
+}

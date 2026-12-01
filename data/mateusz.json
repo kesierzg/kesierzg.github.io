@@ -1,0 +1,241 @@
+{
+  "tytul": "Jaką postacią z Ojca Mateusza jesteś?",
+  "wyniki": {
+    "ksiadz": {
+      "nazwa": "Ksiądz Mateusz",
+      "kim": "księdzem Mateuszem",
+      "opis": "Spokojny, uważny i zawsze o krok przed policją. Najlepiej myślisz w trakcie jazdy.",
+      "obraz": "assets/mateusz/ksiadz.jpg"
+    },
+    "natalia": {
+      "nazwa": "Natalia",
+      "kim": "Natalią",
+      "opis": "Wszystko wiesz, wszystkich nakarmisz i nikomu nie dasz dojść do słowa.",
+      "obraz": "assets/mateusz/natalia.jpg"
+    },
+    "mieczyslaw": {
+      "nazwa": "Mieczysław",
+      "kim": "Mieczysławem",
+      "opis": "Nie szukasz kłopotów, ale one i tak cię znajdują. Najlepiej czujesz się w tle.",
+      "obraz": "assets/mateusz/mieczyslaw.jpg"
+    },
+    "rower": {
+      "nazwa": "Rower",
+      "kim": "rowerem",
+      "opis": "Cichy i niezawodny. Bez ciebie żadne śledztwo by się nie zaczęło.",
+      "obraz": "assets/mateusz/rower.png"
+    }
+  },
+  "pytania": [
+    {
+      "tresc": "Jak spędzasz poranek?",
+      "odpowiedzi": [
+        {
+          "tekst": "Modlitwa i śniadanie",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "Gotuję dla wszystkich",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Kawa i gazeta",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Stoję w sieni i czekam",
+          "wynik": "rower"
+        }
+      ]
+    },
+    {
+      "tresc": "Jak rozwiązujesz problemy?",
+      "odpowiedzi": [
+        {
+          "tekst": "Obserwuję i wyciągam wnioski",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "Mówię wszystkim, co myślę",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Robię swoje i się nie wtrącam",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Zawożę kogoś tam, gdzie trzeba",
+          "wynik": "rower"
+        }
+      ]
+    },
+    {
+      "tresc": "Twoja największa zaleta?",
+      "odpowiedzi": [
+        {
+          "tekst": "Cierpliwość",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "Troskliwość",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Spokój",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Niezawodność",
+          "wynik": "rower"
+        }
+      ]
+    },
+    {
+      "tresc": "Co robisz, gdy ktoś kłamie?",
+      "odpowiedzi": [
+        {
+          "tekst": "Wiem o tym od początku",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "Wypytuję, aż się przyzna",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Udaję, że nie słyszę",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Stoję i patrzę",
+          "wynik": "rower"
+        }
+      ]
+    },
+    {
+      "tresc": "Gdzie najczęściej można cię spotkać?",
+      "odpowiedzi": [
+        {
+          "tekst": "Na plebanii",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "W kuchni",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Gdzieś w Sandomierzu",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Pod plebanią",
+          "wynik": "rower"
+        }
+      ]
+    },
+    {
+      "tresc": "Ulubione danie?",
+      "odpowiedzi": [
+        {
+          "tekst": "Cokolwiek dadzą",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "Rosół własnej roboty",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Schabowy",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Nie mam czasu jeść",
+          "wynik": "rower"
+        }
+      ]
+    },
+    {
+      "tresc": "Jak reagujesz na plotki?",
+      "odpowiedzi": [
+        {
+          "tekst": "Słucham, bo mogą pomóc",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "Sama je roznoszę",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Nie interesują mnie",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Słyszę wszystkie, nic nie mówię",
+          "wynik": "rower"
+        }
+      ]
+    },
+    {
+      "tresc": "Jaki masz stosunek do policji?",
+      "odpowiedzi": [
+        {
+          "tekst": "Pomagam, choć nie proszą",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "Częstuję ich ciastem",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Wolę ich omijać",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Są szybsi, ale ja wszędzie dojadę",
+          "wynik": "rower"
+        }
+      ]
+    },
+    {
+      "tresc": "Jak radzisz sobie z deszczem?",
+      "odpowiedzi": [
+        {
+          "tekst": "Parasol i dalej",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "Zostaję w domu",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Nie zauważam",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Rdzewieję",
+          "wynik": "rower"
+        }
+      ]
+    },
+    {
+      "tresc": "Twoje motto?",
+      "odpowiedzi": [
+        {
+          "tekst": "Każdy zasługuje na drugą szansę",
+          "wynik": "ksiadz"
+        },
+        {
+          "tekst": "Najpierw zjedz, potem gadaj",
+          "wynik": "natalia"
+        },
+        {
+          "tekst": "Spokojnie, będzie dobrze",
+          "wynik": "mieczyslaw"
+        },
+        {
+          "tekst": "Byle do przodu",
+          "wynik": "rower"
+        }
+      ]
+    }
+  ]
+}

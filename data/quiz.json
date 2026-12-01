@@ -1,0 +1,794 @@
+{
+  "id": "gra-o-milion",
+  "tytul": "Quiz komputerowy",
+  "opis": "Walczysz tu o punkty oraz o respekt przesiadywaczy piwnic.",
+  "ustawienia": {
+    "losujPytania": true,
+    "losujOdpowiedzi": true,
+    "limitCzasuSek": 30,
+    "progZaliczenia": 75,
+    "liczbaPytan": 20
+  },
+  "pytania": [
+    {
+      "id": 1,
+      "tresc": "Która pamięć traci dane po wyłączeniu zasilania?",
+      "odpowiedzi": [
+        "SSD",
+        "ROM",
+        "RAM",
+        "HDD"
+      ],
+      "poprawna": 2,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 2,
+      "tresc": "Który port domyślnie obsługuje HTTPS?",
+      "odpowiedzi": [
+        "80",
+        "443",
+        "21",
+        "8080"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 3,
+      "tresc": "Ile wynosi 1 KiB?",
+      "odpowiedzi": [
+        "1000 bajtów",
+        "1024 bajty",
+        "1024 bity",
+        "512 bajtów"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 4,
+      "tresc": "Jaki adres IP oznacza własny komputer (localhost)?",
+      "odpowiedzi": [
+        "192.168.0.1",
+        "0.0.0.0",
+        "127.0.0.1",
+        "255.255.255.255"
+      ],
+      "poprawna": 2,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 5,
+      "tresc": "Który z tych systemów plików jest domyślny w FreeBSD?",
+      "odpowiedzi": [
+        "EXT4",
+        "NTFS",
+        "APFS",
+        "ZFS"
+      ],
+      "poprawna": 3,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 6,
+      "tresc": "Jak nazywa się polska maszyna cyfrowa z 1958 r., uznawana za pierwszy polski komputer?",
+      "odpowiedzi": [
+        "XYZ",
+        "Odra",
+        "Elwro",
+        "Meritum"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 7,
+      "tresc": "Która komenda natychmiast wyłącza system Unix-owy?",
+      "odpowiedzi": [
+        "shutdown -h now",
+        "reboot -f",
+        "halt -r",
+        "exit"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 8,
+      "tresc": "Jak w powłoce sprawdzić kod wyjścia ostatniego polecenia?",
+      "odpowiedzi": [
+        "$?",
+        "$!",
+        "$#",
+        "$$"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 9,
+      "tresc": "Jakie uprawnienia ustawi chmod 755?",
+      "odpowiedzi": [
+        "rwxr-xr-x",
+        "rwxrwxrwx",
+        "rw-r--r--",
+        "rwx------"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 10,
+      "tresc": "Który system plików jest domyślny w nowszych wersjach Windows?",
+      "odpowiedzi": [
+        "FAT32",
+        "NTFS",
+        "exFAT",
+        "ReFS"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 11,
+      "tresc": "Co oznacza w powłoce 2>&1?",
+      "odpowiedzi": [
+        "przekierowanie stderr do stdout",
+        "przekierowanie stdout do stderr",
+        "uruchomienie 2 procesów w tle",
+        "dopisanie do pliku o nazwie 1"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 12,
+      "tresc": "Jaki PID ma zwykle proces init?",
+      "odpowiedzi": [
+        "0",
+        "1",
+        "2",
+        "100"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 13,
+      "tresc": "Co wypisze w bashu echo $((2**10))?",
+      "odpowiedzi": [
+        "1024",
+        "2**10",
+        "20",
+        "100"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 14,
+      "tresc": "Który plik w Linuksie przechowuje hashe haseł użytkowników?",
+      "odpowiedzi": [
+        "/etc/passwd",
+        "/etc/shadow",
+        "/etc/group",
+        "/etc/sudoers"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 15,
+      "tresc": "Jaki skrót wysyła EOF w terminalu?",
+      "odpowiedzi": [
+        "Ctrl+C",
+        "Ctrl+Z",
+        "Ctrl+D",
+        "Ctrl+L"
+      ],
+      "poprawna": 2,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 16,
+      "tresc": "Ile pinów ma wtyk RJ-45?",
+      "odpowiedzi": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "poprawna": 2,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 17,
+      "tresc": "Co oznacza skrót BIOS?",
+      "odpowiedzi": [
+        "Basic Input/Output System",
+        "Binary Integrated Operating System",
+        "Boot Input Order Setup",
+        "Base Internal Operating Software"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 18,
+      "tresc": "Jak w vimie zapisać plik i wyjść?",
+      "odpowiedzi": [
+        ":wq",
+        ":q!",
+        "Ctrl+X",
+        "ZQ"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 19,
+      "tresc": "Które polecenie pokaże porty TCP nasłuchujące na Linuksie?",
+      "odpowiedzi": [
+        "ss -tlnp",
+        "ls -port",
+        "ping -l",
+        "chmod -p"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 20,
+      "tresc": "Ile bitów ma adres IPv6?",
+      "odpowiedzi": [
+        "32",
+        "64",
+        "128",
+        "256"
+      ],
+      "poprawna": 2,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 21,
+      "tresc": "Który rekord DNS wskazuje serwer poczty domeny?",
+      "odpowiedzi": [
+        "A",
+        "CNAME",
+        "MX",
+        "TXT"
+      ],
+      "poprawna": 2,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 22,
+      "tresc": "Który rekord DNS przechowuje adres IPv6?",
+      "odpowiedzi": [
+        "A",
+        "AAAA",
+        "PTR",
+        "SRV"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 23,
+      "tresc": "Na jakim porcie domyślnie działa SSH?",
+      "odpowiedzi": [
+        "21",
+        "22",
+        "23",
+        "25"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 24,
+      "tresc": "Który kod HTTP oznacza „I'm a teapot”?",
+      "odpowiedzi": [
+        "404",
+        "418",
+        "451",
+        "503"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 25,
+      "tresc": "Który kod HTTP oznacza trwałe przekierowanie?",
+      "odpowiedzi": [
+        "301",
+        "302",
+        "304",
+        "307"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 26,
+      "tresc": "Ile hostów można zaadresować w podsieci IPv4 /24?",
+      "odpowiedzi": [
+        "254",
+        "255",
+        "256",
+        "512"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 27,
+      "tresc": "Który protokół transportowy działa bez nawiązywania połączenia?",
+      "odpowiedzi": [
+        "TCP",
+        "UDP",
+        "IP",
+        "ICMP"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 28,
+      "tresc": "Z jakiego protokołu korzysta ping?",
+      "odpowiedzi": [
+        "TCP",
+        "UDP",
+        "ICMP",
+        "ARP"
+      ],
+      "poprawna": 2,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 29,
+      "tresc": "Który protokół zamienia adres IP na adres MAC w sieci lokalnej?",
+      "odpowiedzi": [
+        "ARP",
+        "DNS",
+        "DHCP",
+        "NAT"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 30,
+      "tresc": "Ile bajtów ma adres MAC?",
+      "odpowiedzi": [
+        "4",
+        "6",
+        "8",
+        "16"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 31,
+      "tresc": "Który zakres adresów jest prywatny według RFC 1918?",
+      "odpowiedzi": [
+        "172.16.0.0/12",
+        "100.64.0.0/10",
+        "169.254.0.0/16",
+        "8.8.0.0/16"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 32,
+      "tresc": "Jak nazywała się sieć z 1969 r., poprzednik Internetu?",
+      "odpowiedzi": [
+        "ARPANET",
+        "NSFNET",
+        "Usenet",
+        "BITNET"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 33,
+      "tresc": "Kto stworzył World Wide Web?",
+      "odpowiedzi": [
+        "Vint Cerf",
+        "Tim Berners-Lee",
+        "Marc Andreessen",
+        "Linus Torvalds"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 34,
+      "tresc": "Co oznacza skrót TLS?",
+      "odpowiedzi": [
+        "Transport Layer Security",
+        "Total Link Safety",
+        "Transfer Line Secure",
+        "Trusted Layer Socket"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 35,
+      "tresc": "Który menedżer pakietów jest domyślny w Red Hat Linux?",
+      "odpowiedzi": [
+        "apt",
+        "pacman",
+        "dnf",
+        "zypper"
+      ],
+      "poprawna": 2,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 36,
+      "tresc": "Na jakim porcie domyślnie działa pulpit zdalny Windows (RDP)?",
+      "odpowiedzi": [
+        "22",
+        "3389",
+        "5900",
+        "445"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 37,
+      "tresc": "Które złącze przesyła obraz cyfrowo?",
+      "odpowiedzi": [
+        "VGA",
+        "HDMI",
+        "S-Video",
+        "Composite"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 38,
+      "tresc": "Ile to 0xFF w systemie dziesiętnym?",
+      "odpowiedzi": [
+        "255",
+        "256",
+        "127",
+        "1515"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 39,
+      "tresc": "Który poziom RAID to lustrzane kopie dysków (mirroring)?",
+      "odpowiedzi": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6"
+      ],
+      "poprawna": 1,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 40,
+      "tresc": "Jaka jest maksymalna wartość pola TTL w nagłówku IPv4?",
+      "odpowiedzi": [
+        "255",
+        "128",
+        "64",
+        "65535"
+      ],
+      "poprawna": 0,
+      "kategoria": "komputery"
+    },
+    {
+      "id": 41,
+      "tresc": "Jaka jest stolica Australii?",
+      "odpowiedzi": [
+        "Sydney",
+        "Canberra",
+        "Melbourne",
+        "Perth"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 42,
+      "tresc": "Który pierwiastek ma symbol Au?",
+      "odpowiedzi": [
+        "Srebro",
+        "Złoto",
+        "Glin",
+        "Argon"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 43,
+      "tresc": "Ile kości ma dorosły człowiek?",
+      "odpowiedzi": [
+        "186",
+        "206",
+        "226",
+        "256"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 44,
+      "tresc": "Kto napisał „Lalkę”?",
+      "odpowiedzi": [
+        "Bolesław Prus",
+        "Henryk Sienkiewicz",
+        "Stefan Żeromski",
+        "Eliza Orzeszkowa"
+      ],
+      "poprawna": 0,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 45,
+      "tresc": "Który ocean jest największy?",
+      "odpowiedzi": [
+        "Atlantycki",
+        "Indyjski",
+        "Spokojny",
+        "Arktyczny"
+      ],
+      "poprawna": 2,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 46,
+      "tresc": "W którym roku Polska wstąpiła do Unii Europejskiej?",
+      "odpowiedzi": [
+        "1999",
+        "2004",
+        "2007",
+        "2001"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 47,
+      "tresc": "Która planeta Układu Słonecznego jest najgorętsza?",
+      "odpowiedzi": [
+        "Merkury",
+        "Wenus",
+        "Mars",
+        "Jowisz"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 48,
+      "tresc": "Kto namalował „Bitwę pod Grunwaldem”?",
+      "odpowiedzi": [
+        "Jan Matejko",
+        "Józef Chełmoński",
+        "Jacek Malczewski",
+        "Stanisław Wyspiański"
+      ],
+      "poprawna": 0,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 49,
+      "tresc": "Jaki gaz dominuje w atmosferze Ziemi?",
+      "odpowiedzi": [
+        "Tlen",
+        "Azot",
+        "Argon",
+        "Dwutlenek węgla"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 50,
+      "tresc": "Jaka jest w przybliżeniu prędkość światła w próżni?",
+      "odpowiedzi": [
+        "300 000 km/s",
+        "30 000 km/s",
+        "3 000 000 km/s",
+        "300 km/s"
+      ],
+      "poprawna": 0,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 51,
+      "tresc": "Który kompozytor pod koniec życia był głuchy?",
+      "odpowiedzi": [
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Fryderyk Chopin",
+        "Johann Sebastian Bach"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 52,
+      "tresc": "Jaki jest najwyższy szczyt Polski?",
+      "odpowiedzi": [
+        "Śnieżka",
+        "Rysy",
+        "Babia Góra",
+        "Giewont"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 53,
+      "tresc": "Jaka jest stolica Kanady?",
+      "odpowiedzi": [
+        "Toronto",
+        "Ottawa",
+        "Vancouver",
+        "Montreal"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 54,
+      "tresc": "Kto sformułował teorię względności?",
+      "odpowiedzi": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Niels Bohr",
+        "Nikola Tesla"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 55,
+      "tresc": "Które państwo jest najmniejsze na świecie?",
+      "odpowiedzi": [
+        "Monako",
+        "Watykan",
+        "San Marino",
+        "Liechtenstein"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 56,
+      "tresc": "Ile serc ma ośmiornica?",
+      "odpowiedzi": [
+        "1",
+        "2",
+        "3",
+        "8"
+      ],
+      "poprawna": 2,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 57,
+      "tresc": "Który pierwiastek ma liczbę atomową 1?",
+      "odpowiedzi": [
+        "Hel",
+        "Wodór",
+        "Lit",
+        "Tlen"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 58,
+      "tresc": "Kto jest autorem „Pana Tadeusza”?",
+      "odpowiedzi": [
+        "Adam Mickiewicz",
+        "Juliusz Słowacki",
+        "Cyprian Kamil Norwid",
+        "Zygmunt Krasiński"
+      ],
+      "poprawna": 0,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 59,
+      "tresc": "Jaka jest waluta Japonii?",
+      "odpowiedzi": [
+        "Juan",
+        "Jen",
+        "Won",
+        "Rupia"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 60,
+      "tresc": "Jakie zwierzę jest największym ssakiem?",
+      "odpowiedzi": [
+        "Słoń afrykański",
+        "Płetwal błękitny",
+        "Kaszalot",
+        "Żyrafa"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 61,
+      "tresc": "Kto pierwszy stanął na Księżycu?",
+      "odpowiedzi": [
+        "Jurij Gagarin",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Michael Collins"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 62,
+      "tresc": "Która grupa krwi to uniwersalny dawca?",
+      "odpowiedzi": [
+        "AB Rh+",
+        "0 Rh−",
+        "A Rh+",
+        "B Rh−"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 63,
+      "tresc": "W jakim mieście stoi Koloseum?",
+      "odpowiedzi": [
+        "Ateny",
+        "Rzym",
+        "Neapol",
+        "Florencja"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 64,
+      "tresc": "Która Polka dostała Nagrodę Nobla dwa razy?",
+      "odpowiedzi": [
+        "Wisława Szymborska",
+        "Maria Skłodowska-Curie",
+        "Olga Tokarczuk",
+        "Irena Sendlerowa"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    },
+    {
+      "id": 65,
+      "tresc": "W którym roku upadł mur berliński?",
+      "odpowiedzi": [
+        "1985",
+        "1989",
+        "1991",
+        "1993"
+      ],
+      "poprawna": 1,
+      "kategoria": "wiedza ogólna"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "tytul": "Jakim rodzajem rury hydrauliczno-przemysłowej jesteś?",
+  "wyniki": {
+    "miedziana": {
+      "nazwa": "Rura miedziana",
+      "kim": "rurą miedzianą",
+      "opis": "Drogi, porządny i dobrze przewodzisz ciepło. Ludzie cię lubią, złodzieje złomu też.",
+      "obraz": "assets/rura/miedziana.jpg"
+    },
+    "pvc": {
+      "nazwa": "Rura PVC",
+      "kim": "rurą PVC",
+      "opis": "Lekki, tani i nie rdzewiejesz. Gorzej znosisz wysokie temperatury.",
+      "obraz": "assets/rura/pvc.png"
+    },
+    "stalowa": {
+      "nazwa": "Rura stalowa",
+      "kim": "rurą stalową",
+      "opis": "Twardy, ciężki i wytrzymujesz każde ciśnienie. Z wiekiem trochę rdzewiejesz.",
+      "obraz": "assets/rura/stalowa.jpg"
+    },
+    "zeliwna": {
+      "nazwa": "Rura żeliwna",
+      "kim": "rurą żeliwną",
+      "opis": "Stary, ciężki i nie do zdarcia. Wszystko przez ciebie przechodzi, a ty nic nie mówisz.",
+      "obraz": "assets/rura/zeliwna.jpg"
+    }
+  },
+  "pytania": [
+    {
+      "tresc": "Jak reagujesz na stres?",
+      "odpowiedzi": [
+        {
+          "tekst": "Robię się czerwony",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "Wyginam się, ale nie pękam",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "Wytrzymuję wszystko",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "Nie reaguję",
+          "wynik": "zeliwna"
+        }
+      ]
+    },
+    {
+      "tresc": "Ile kosztujesz w utrzymaniu?",
+      "odpowiedzi": [
+        {
+          "tekst": "Sporo, ale warto",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "Prawie nic",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "Średnio",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "Raz na 50 lat coś trzeba zrobić",
+          "wynik": "zeliwna"
+        }
+      ]
+    },
+    {
+      "tresc": "Gdzie czujesz się najlepiej?",
+      "odpowiedzi": [
+        {
+          "tekst": "W łazience",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "W ogródku",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "W fabryce",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "W piwnicy",
+          "wynik": "zeliwna"
+        }
+      ]
+    },
+    {
+      "tresc": "Co robisz w weekend?",
+      "odpowiedzi": [
+        {
+          "tekst": "Wychodzę do ludzi",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "Nic, odpoczywam",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "Pracuję fizycznie",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "Siedzę w ciszy",
+          "wynik": "zeliwna"
+        }
+      ]
+    },
+    {
+      "tresc": "Jak znosisz upał?",
+      "odpowiedzi": [
+        {
+          "tekst": "Świetnie",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "Mięknę",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "Bez problemu",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "Nawet nie zauważam",
+          "wynik": "zeliwna"
+        }
+      ]
+    },
+    {
+      "tresc": "Twoja największa wada?",
+      "odpowiedzi": [
+        {
+          "tekst": "Wszyscy chcą mnie ukraść",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "Nie znoszę gorąca",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "Rdzewieję",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "Jestem ciężki w obyciu",
+          "wynik": "zeliwna"
+        }
+      ]
+    },
+    {
+      "tresc": "Jak widzą cię inni?",
+      "odpowiedzi": [
+        {
+          "tekst": "Elegancki",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "Praktyczny",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "Twardy",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "Staroświecki",
+          "wynik": "zeliwna"
+        }
+      ]
+    },
+    {
+      "tresc": "Ulubiony napój?",
+      "odpowiedzi": [
+        {
+          "tekst": "Herbata z cytryną",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "Woda z kranu",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "Czarna kawa",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "Kompot od babci",
+          "wynik": "zeliwna"
+        }
+      ]
+    },
+    {
+      "tresc": "Jak się kłócisz?",
+      "odpowiedzi": [
+        {
+          "tekst": "Z klasą",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "Ustępuję",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "Do końca",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "Milczę i czekam",
+          "wynik": "zeliwna"
+        }
+      ]
+    },
+    {
+      "tresc": "Ile lat chcesz przeżyć?",
+      "odpowiedzi": [
+        {
+          "tekst": "70",
+          "wynik": "miedziana"
+        },
+        {
+          "tekst": "50",
+          "wynik": "pvc"
+        },
+        {
+          "tekst": "80",
+          "wynik": "stalowa"
+        },
+        {
+          "tekst": "100 i więcej",
+          "wynik": "zeliwna"
+        }
+      ]
+    }
+  ]
+}
