@@ -16,6 +16,7 @@ body[data-category="mateusz"] { --accent: #9b6bd6; }
 * { box-sizing: border-box; }
 
 html, body { height: 100%; }
+html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: #000;
@@ -29,7 +30,7 @@ body {
 
 body[data-category="komputery"] { font-family: "FakeReceipt", "Times New Roman", Times, serif; }
 body[data-category="komputery"] :is(header h1, .summary h2, .settings h2) { font-family: "Linebeam", sans-serif; font-weight: normal; }
-body[data-mode="personality"] { font-family: "Comic Sans MS", "Comic Sans", "Comic Neue", cursive; }
+body[data-mode="personality"] { font-family: "Comic Sans MS", "Comic Sans", "Comic Neue", sans-serif; }
 
 #screen {
   width: min(100vw, 160vh);
@@ -213,3 +214,36 @@ body[data-view="start"] main { flex: 0 0 auto; }
   font: 12px monospace; color: #ddd;
 }
 .debug button, .debug select { font: inherit; }
+
+@media (max-aspect-ratio: 1/1) {
+  body { align-items: stretch; height: 100dvh; }
+  #screen {
+    width: 100vw; height: 100dvh; aspect-ratio: auto;
+    font-size: calc(100vw / 26 * var(--fit, 1));
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  main { padding: 0.6em 0.8em; }
+  .strap-btn { width: min(20em, 90vw); }
+  .layout { grid-template-columns: 1fr; }
+  .layout aside { order: -1; }
+  .ladder { display: none; }
+  .stats { margin-bottom: 0.4em; }
+  .answers { grid-template-columns: 1fr; }
+  .answer, .answer:nth-child(even),
+  .answer.selected, .answer.correct, .answer.wrong,
+  .answer.selected:nth-child(even), .answer.wrong:nth-child(even), .answer.correct:nth-child(even) {
+    background-image: url("assets/button.png"); padding: 0 1.4em; color: #fff;
+  }
+  .answer.selected { filter: sepia(1) saturate(4) hue-rotate(5deg) brightness(1.1); }
+  .answer.correct { filter: sepia(1) saturate(5) hue-rotate(70deg); }
+  .answer.wrong { filter: sepia(1) saturate(6) hue-rotate(-45deg); }
+  .question { padding: 1em 9%; }
+  .question p { font-size: 1.15em; }
+  .lifeline { width: 5.5em; }
+  .choice { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto repeat(2, minmax(2em, auto)); width: 100%; }
+  .choice > span { grid-column: 1 / -1; }
+  .settings, .start { width: 100%; }
+  .info { font-size: 0.95em; }
+  .chart.horizontal .row { grid-template-columns: 7em 1fr; }
+  .result-img { max-width: 85%; }
+}
