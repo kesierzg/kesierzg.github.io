@@ -47,7 +47,7 @@ function byId(id: string): HTMLElement {
 class Sounds {
   muted = false;
   music = true;
-  private readonly theme = Object.assign(new Audio("assets/qscv.mp3"), { loop: true });
+  private readonly theme = Object.assign(new Audio("assets/qscv.mp3"), { loop: true, preload: "auto" });
   private wantTheme = false;
 
   play(src: string): void {

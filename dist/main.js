@@ -22,7 +22,7 @@ class Sounds {
     constructor() {
         this.muted = false;
         this.music = true;
-        this.theme = Object.assign(new Audio("assets/qscv.mp3"), { loop: true });
+        this.theme = Object.assign(new Audio("assets/qscv.mp3"), { loop: true, preload: "auto" });
         this.wantTheme = false;
     }
     play(src) {
